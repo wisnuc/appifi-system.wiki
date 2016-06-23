@@ -37,6 +37,7 @@ We use VMware software to install the whole appifi-system under host PC with Win
   - Create appifi bootstrap service
   - Create appifi bootstrap update Service & timer
   - Enable & Disable some service with systemctl
++ type 'exit' in shell
 + type 'poweroff' in shell
 + Copy VMware image on Window 7
 + Done
