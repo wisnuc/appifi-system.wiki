@@ -18,5 +18,24 @@ We use VMware software to install the whole appifi-system under host PC with Win
   - Hard disk: 80G
   - Others: Default
 + **appifi-system Related**
-  - OS: Ubuntu 14.04
-  - Essential Softwares: Docker Nodejs 
+  - OS: Ubuntu 16.04 64bit
+  - Essential Softwares: **Docker** **Nodejs** 
+
+### Procedure
++ Use VMware to install Ubuntu 16.04
++ Enter shell after install Ubuntu 16.04 success
++ chroot /target
++ run autorun.sh
+  - Edit & update APT sourcelist
+  - Install avahi with apt-get
+  - Install Nodejs with binary lib
+  - Install docker with apt-get
+  - Create some folders under 'wisnuc'
+  - Get 'appifi-bootstrap-update.packed.js' with wget
+  - Get 'appifi-bootstrap.js.sha1' with wget
+  - Create appifi bootstrap service
+  - Create appifi bootstrap update Service & timer
+  - Enable & Disable some service with systemctl
++ type 'poweroff' in shell
++ Copy VMware image on Window 7
++ Done
