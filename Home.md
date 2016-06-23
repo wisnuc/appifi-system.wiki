@@ -25,6 +25,7 @@ We use VMware software to install the whole appifi-system under host PC with Win
 + Use VMware to install Ubuntu 16.04
 + Enter shell after install Ubuntu 16.04 success
 + chroot /target
++ wget autorun.sh from https://raw.githubusercontent.com/wisnuc/appifi-system/master/autorun.sh
 + run autorun.sh
   - Edit & update APT sourcelist
   - Install avahi with apt-get
