@@ -18,7 +18,7 @@ We use VMware software to install the whole appifi-system under host PC with Win
   - Hard disk: 80G
   - Others: Default
 + **appifi-system Related**
-  - OS: Ubuntu 16.04 64bit
+  - OS: Ubuntu 16.04 64bit Server
   - Essential Softwares: **Docker** **Nodejs** 
 
 ### Procedure
@@ -39,5 +39,6 @@ We use VMware software to install the whole appifi-system under host PC with Win
   - Enable & Disable some service with systemctl
 + type 'exit' in shell
 + type 'poweroff' in shell
-+ Copy VMware image on Window 7
++ Use VMware "export as ovf" on Window 7
++ Copy files you need
 + Done
