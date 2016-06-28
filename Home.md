@@ -40,5 +40,5 @@ We use VMware software to install the whole appifi-system under host PC with Win
 + type 'exit' in shell
 + type 'poweroff' in shell
 + Use VMware "export as ovf" on Window 7
-+ Copy files you need
++ Copy files you need (*.mf file maybe make virtual box import failed)
 + Done
