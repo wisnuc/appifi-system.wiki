@@ -23,6 +23,7 @@ We use VMware software to install the whole appifi-system under host PC with Win
 
 ### Procedure
 + Use VMware to install Ubuntu 16.04
++ HostName: wisnuc UserName: wisnuc Password: wisnuc (Remember to install openssh-server)
 + Enter shell after install Ubuntu 16.04 success
 + chroot /target
 + wget autorun.sh from https://raw.githubusercontent.com/wisnuc/appifi-system/master/autorun.sh
